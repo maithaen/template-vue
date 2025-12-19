@@ -1,0 +1,95 @@
+{
+    "app": {
+        "name": "ແມ່ແບບ Vue",
+        "description": "ແມ່ແບບ Vue 3 + Go Fiber ພ້ອມໃຊ້ງານ"
+    },
+    "nav": {
+        "home": "ໜ້າຫຼັກ",
+        "items": "ລາຍການ",
+        "settings": "ການຕັ້ງຄ່າ"
+    },
+    "sidebar": {
+        "toggle": "ເປີດ/ປິດ ແຖບຂ້າງ",
+        "collapse": "ຫຍໍ້",
+        "expand": "ຂະຫຍາຍ"
+    },
+    "theme": {
+        "toggle": "ປ່ຽນຮູບແບບ",
+        "light": "ສະຫວ່າງ",
+        "dark": "ມືດ",
+        "system": "ລະບົບ"
+    },
+    "language": {
+        "select": "ເລືອກພາສາ",
+        "current": "ພາສາລາວ"
+    },
+    "home": {
+        "title": "ຍິນດີຕ້ອນຮັບ",
+        "subtitle": "ແມ່ແບບ Vue 3 + Go Fiber ພ້ອມໃຊ້ງານ",
+        "description": "ແມ່ແບບ full-stack ທັນສະໄໝທີ່ປະກອບດ້ວຍ Vue 3, TypeScript, shadcn-vue, Go Fiber, ແລະ MongoDB.",
+        "features": {
+            "title": "ຄຸນສົມບັດ",
+            "frontend": "Frontend Vue 3 + TypeScript",
+            "backend": "Backend Go Fiber",
+            "database": "ຖານຂໍ້ມູນ MongoDB",
+            "i18n": "ຮອງຮັບຫຼາຍພາສາ",
+            "theme": "ຮູບແບບມືດ/ສະຫວ່າງ",
+            "docker": "ພ້ອມໃຊ້ Docker"
+        },
+        "getStarted": "ເລີ່ມຕົ້ນ",
+        "viewItems": "ເບິ່ງລາຍການ"
+    },
+    "items": {
+        "title": "ລາຍການ",
+        "subtitle": "ຈັດການລາຍການຂອງທ່ານ",
+        "add": "ເພີ່ມລາຍການ",
+        "edit": "ແກ້ໄຂ",
+        "delete": "ລຶບ",
+        "search": "ຄົ້ນຫາລາຍການ...",
+        "empty": "ບໍ່ພົບລາຍການ",
+        "emptyDescription": "ສ້າງລາຍການທຳອິດຂອງທ່ານເພື່ອເລີ່ມຕົ້ນ.",
+        "form": {
+            "name": "ຊື່",
+            "description": "ລາຍລະອຽດ",
+            "status": "ສະຖານະ",
+            "submit": "ບັນທຶກ",
+            "cancel": "ຍົກເລີກ"
+        },
+        "status": {
+            "active": "ໃຊ້ງານ",
+            "inactive": "ບໍ່ໃຊ້ງານ",
+            "pending": "ລໍຖ້າ"
+        },
+        "confirmDelete": "ທ່ານແນ່ໃຈບໍ່ວ່າຕ້ອງການລຶບລາຍການນີ້?",
+        "deleteSuccess": "ລຶບລາຍການສຳເລັດ",
+        "saveSuccess": "ບັນທຶກລາຍການສຳເລັດ"
+    },
+    "settings": {
+        "title": "ການຕັ້ງຄ່າ",
+        "subtitle": "ຈັດການການຕັ້ງຄ່າຂອງທ່ານ",
+        "appearance": {
+            "title": "ຮູບລັກສະນະ",
+            "description": "ປັບແຕ່ງຮູບລັກສະນະ",
+            "theme": "ຮູບແບບ",
+            "language": "ພາສາ"
+        },
+        "about": {
+            "title": "ກ່ຽວກັບ",
+            "version": "ເວີຊັ່ນ",
+            "description": "ແມ່ແບບ Vue 3 + Go Fiber ພ້ອມໃຊ້ງານ"
+        }
+    },
+    "common": {
+        "loading": "ກຳລັງໂຫຼດ...",
+        "error": "ເກີດຂໍ້ຜິດພາດ",
+        "retry": "ລອງໃໝ່",
+        "save": "ບັນທຶກ",
+        "cancel": "ຍົກເລີກ",
+        "delete": "ລຶບ",
+        "edit": "ແກ້ໄຂ",
+        "create": "ສ້າງ",
+        "search": "ຄົ້ນຫາ",
+        "noResults": "ບໍ່ພົບຜົນລັບ",
+        "actions": "ການດຳເນີນການ"
+    }
+}

@@ -1,0 +1,96 @@
+version: '3.8'
+
+# Development Docker Compose with hot reload support
+
+services:
+  # ===========================================
+  # Frontend - Vue 3 Dev Server
+  # ===========================================
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.dev
+    container_name: template-vue-frontend-dev
+    restart: unless-stopped
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    environment:
+      - VITE_API_URL=http://localhost:3000
+    depends_on:
+      - backend
+    networks:
+      - app-network
+
+  # ===========================================
+  # Backend - Go Fiber with Air (Hot Reload)
+  # ===========================================
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.dev
+    container_name: template-vue-backend-dev
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./backend:/app
+    environment:
+      - PORT=3000
+      - GO_ENV=development
+      - MONGODB_URI=mongodb://mongodb:27017
+      - MONGODB_DATABASE=template_vue_dev
+      - CORS_ORIGINS=http://localhost:5173
+    depends_on:
+      - mongodb
+    networks:
+      - app-network
+
+  # ===========================================
+  # MongoDB Database
+  # ===========================================
+  mongodb:
+    image: mongo:7
+    container_name: template-vue-mongodb-dev
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_dev_data:/data/db
+    environment:
+      - MONGO_INITDB_DATABASE=template_vue_dev
+    networks:
+      - app-network
+
+  # ===========================================
+  # Mongo Express - Database UI (Optional)
+  # ===========================================
+  mongo-express:
+    image: mongo-express:latest
+    container_name: template-vue-mongo-express
+    restart: unless-stopped
+    ports:
+      - "8081:8081"
+    environment:
+      - ME_CONFIG_MONGODB_URL=mongodb://mongodb:27017
+      - ME_CONFIG_BASICAUTH=false
+    depends_on:
+      - mongodb
+    networks:
+      - app-network
+
+# ===========================================
+# Networks
+# ===========================================
+networks:
+  app-network:
+    driver: bridge
+
+# ===========================================
+# Volumes
+# ===========================================
+volumes:
+  mongodb_dev_data:
+    driver: local

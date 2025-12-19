@@ -1,0 +1,95 @@
+{
+    "app": {
+        "name": "Template Vue",
+        "description": "Production-ready Vue 3 + Go Fiber template"
+    },
+    "nav": {
+        "home": "Home",
+        "items": "Items",
+        "settings": "Settings"
+    },
+    "sidebar": {
+        "toggle": "Toggle sidebar",
+        "collapse": "Collapse",
+        "expand": "Expand"
+    },
+    "theme": {
+        "toggle": "Toggle theme",
+        "light": "Light",
+        "dark": "Dark",
+        "system": "System"
+    },
+    "language": {
+        "select": "Select language",
+        "current": "English"
+    },
+    "home": {
+        "title": "Welcome",
+        "subtitle": "Production-ready Vue 3 + Go Fiber Template",
+        "description": "A modern full-stack template featuring Vue 3, TypeScript, shadcn-vue, Go Fiber, and MongoDB.",
+        "features": {
+            "title": "Features",
+            "frontend": "Vue 3 + TypeScript Frontend",
+            "backend": "Go Fiber Backend",
+            "database": "MongoDB Database",
+            "i18n": "Multi-language Support",
+            "theme": "Dark/Light Theme",
+            "docker": "Docker Ready"
+        },
+        "getStarted": "Get Started",
+        "viewItems": "View Items"
+    },
+    "items": {
+        "title": "Items",
+        "subtitle": "Manage your items",
+        "add": "Add Item",
+        "edit": "Edit",
+        "delete": "Delete",
+        "search": "Search items...",
+        "empty": "No items found",
+        "emptyDescription": "Create your first item to get started.",
+        "form": {
+            "name": "Name",
+            "description": "Description",
+            "status": "Status",
+            "submit": "Save",
+            "cancel": "Cancel"
+        },
+        "status": {
+            "active": "Active",
+            "inactive": "Inactive",
+            "pending": "Pending"
+        },
+        "confirmDelete": "Are you sure you want to delete this item?",
+        "deleteSuccess": "Item deleted successfully",
+        "saveSuccess": "Item saved successfully"
+    },
+    "settings": {
+        "title": "Settings",
+        "subtitle": "Manage your preferences",
+        "appearance": {
+            "title": "Appearance",
+            "description": "Customize the look and feel",
+            "theme": "Theme",
+            "language": "Language"
+        },
+        "about": {
+            "title": "About",
+            "version": "Version",
+            "description": "Vue 3 + Go Fiber Production Template"
+        }
+    },
+    "common": {
+        "loading": "Loading...",
+        "error": "An error occurred",
+        "retry": "Retry",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "create": "Create",
+        "search": "Search",
+        "noResults": "No results found",
+        "actions": "Actions"
+    }
+}
