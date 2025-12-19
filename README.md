@@ -92,21 +92,21 @@ template-vue/
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/template-vue.git my-project
+git clone https://github.com/maithaen/template-vue.git my-project
 cd my-project
 
 # Rename the project (Windows PowerShell)
-.\scripts\rename.ps1 -NewName "my-project" -GoModule "github.com/username/my-project"
+.\scripts\rename.ps1 -NewName "my-project" -GoModule "github.com/maithaen/my-project"   
 
 # Or on Linux/Mac
-./scripts/rename.sh my-project github.com/username/my-project
+./scripts/rename.sh my-project github.com/maithaen/my-project
 ```
 
 ### Option 2: Manual Setup
 
 ```bash
 # Clone
-git clone https://github.com/your-username/template-vue.git
+git clone https://github.com/maithaen/template-vue.git
 cd template-vue
 
 # Copy environment file
